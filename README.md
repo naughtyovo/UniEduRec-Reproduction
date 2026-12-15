@@ -1,8 +1,56 @@
 # UniEduRec Reproduction · Phase 8D
 
-复现 [UniEduRec](https://github.com/andykcer/UniEduRec/tree/2b0af303748aae9fed197f24afc42f733d11946e) 的四模型特征消融。固定 MOOCCubeX 评价样本，配对使用 2026、2027、2028 三个种子。每次训练 3 轮，按完整验证集 Filtered HR@5 选择磁盘最佳权重。
+## 原始项目与复现声明
+
+本仓库独立复现 [andykcer/UniEduRec](https://github.com/andykcer/UniEduRec) 公开版本 **V0.0** 的 Phase 8D 特征消融实验，代码基于上游提交 [`2b0af30`](https://github.com/andykcer/UniEduRec/tree/2b0af303748aae9fed197f24afc42f733d11946e)。UniEduRec 的原始模型设计及相关研究成果归原项目作者。本仓库用于独立复现、实验验证和后续研究。
+
+我们固定 MOOCCubeX 的数据划分和评价样本，分别训练 M0、Side-only、Time-only 和 Full。每个模型使用相同的三个随机种子，共完成 **4 个模型 × 3 个种子 = 12 组实验**。每轮在完整 Natural 验证集上评价，按 Filtered HR@5 选择最佳轮次，测试前重新加载对应的 `best.pt`。
 
 [研究报告](docs/report.md) · [复跑步骤](docs/commands.md) · [全部指标](results/summary.csv) · [逐轮记录](results/epochs.csv) · [环境配置](results/settings.csv) · [输入与模型哈希](results/integrity.csv)
+
+## 实验环境（Environment）
+
+| 硬件或软件 | 实验配置 |
+|---|---|
+| 操作系统 | Linux 5.15 |
+| GPU | NVIDIA GeForce GTX 1080 Ti |
+| 显存 | 11 GiB |
+| NVIDIA 驱动 | 550.163.01 |
+| Python | 3.11.11 |
+| PyTorch | 2.5.1+cu124 |
+| CUDA | 12.4 |
+| cuDNN | 9.1.0 |
+| NumPy | 2.2.4 |
+| pandas | 3.1.2 |
+| PyArrow | 26.0.1 |
+
+[运行环境记录](experiments/M1a_Full/seed_2026/environment.json) · [完整依赖版本](environment/requirements.freeze.txt)
+
+## 实验超参数（Hyperparameters）
+
+| 参数 | 取值 |
+|---|---|
+| 嵌入维度 | 64 |
+| Transformer 层数 | 每条历史流 2 层 |
+| 注意力头数 | 4 |
+| 最大序列长度 | 每条历史流 50 |
+| 训练批大小 | 128 |
+| 训练轮数 | 3 |
+| 学习率 | 0.001 |
+| 权重衰减 | 0.000001 |
+| 优化器 | AdamW |
+| 损失函数 | BPR |
+| 训练随机种子 | 2026、2027、2028 |
+
+## 原作者代码与本次复现工作
+
+**原作者提供**了 UniEduRec 模型架构、数据预处理逻辑、BPR 训练逻辑、评价协议和 [Phase 8D 消融实验设计](https://github.com/andykcer/UniEduRec/blob/2b0af303748aae9fed197f24afc42f733d11946e/docs/V3_phase8D_factorial_experiment_report.md)。
+
+**本次复现**沿用上游训练函数，完成以下工作。
+
+- 搭建独立实验环境，验证数据完整性，执行 CUDA 预检查和小规模训练测试。
+- 新增[单模型训练入口](scripts/run_selected_experiments.py)和[多种子调度脚本](scripts/run_full_multiseed.py)，运行[完整消融实验](scripts/run_ablation.py)。
+- 核对模型权重和输入数据的 SHA256，汇总三种子的均值、样本标准差及配对差异，绘制图表并与[原作者结果逐项对比](results/comparison.csv)。
 
 ## Natural–Filtered · HR@5
 
