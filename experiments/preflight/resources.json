@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "torch": "2.5.1+cu124",
+  "models": [
+    {
+      "model": "M0_baseline",
+      "model_devices": [
+        "cuda:0"
+      ],
+      "output_device": "cuda:0",
+      "forward_seconds": 0.2847218899987638,
+      "nan": 0,
+      "inf": 0
+    },
+    {
+      "model": "M1a_S_side_only",
+      "model_devices": [
+        "cuda:0"
+      ],
+      "output_device": "cuda:0",
+      "forward_seconds": 0.027152083115652204,
+      "nan": 0,
+      "inf": 0
+    },
+    {
+      "model": "M1a_T_time_only",
+      "model_devices": [
+        "cuda:0"
+      ],
+      "output_device": "cuda:0",
+      "forward_seconds": 0.007518023950979114,
+      "nan": 0,
+      "inf": 0
+    },
+    {
+      "model": "M1a_Full",
+      "model_devices": [
+        "cuda:0"
+      ],
+      "output_device": "cuda:0",
+      "forward_seconds": 0.009737469023093581,
+      "nan": 0,
+      "inf": 0
+    }
+  ],
+  "gpu": "NVIDIA GeForce GTX 1080 Ti",
+  "elapsed_seconds": 194.13659889693372,
+  "peak_rss_MiB": 5882.44921875,
+  "peak_allocated_MiB": 439.23681640625,
+  "peak_reserved_MiB": 444.0
+}

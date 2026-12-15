@@ -1,0 +1,147 @@
+{
+  "checks": [
+    {
+      "model": "M0_baseline",
+      "feature": {
+        "use_side": false,
+        "use_age": false,
+        "use_video_time": false,
+        "use_problem_time": false
+      },
+      "params": 95075201,
+      "audit": {
+        "common_keys": 63,
+        "max_abs_diff": 0.0,
+        "extra_keys": [],
+        "seed": 2026,
+        "feature": {
+          "use_side": false,
+          "use_age": false,
+          "use_video_time": false,
+          "use_problem_time": false
+        },
+        "model_kind": "base"
+      },
+      "forward_shape": [
+        8,
+        5
+      ],
+      "finite": true
+    },
+    {
+      "model": "M1a_S_side_only",
+      "feature": {
+        "use_side": true,
+        "use_age": false,
+        "use_video_time": false,
+        "use_problem_time": false
+      },
+      "params": 106649473,
+      "audit": {
+        "common_keys": 63,
+        "max_abs_diff": 0.0,
+        "extra_keys": [
+          "course_emb.weight",
+          "course_proj.weight",
+          "exercise_emb.weight",
+          "exercise_proj.weight",
+          "problem_exercise_idx",
+          "video_course_idx"
+        ],
+        "seed": 2026,
+        "feature": {
+          "use_side": true,
+          "use_age": false,
+          "use_video_time": false,
+          "use_problem_time": false
+        },
+        "model_kind": "flex"
+      },
+      "forward_shape": [
+        8,
+        5
+      ],
+      "finite": true
+    },
+    {
+      "model": "M1a_T_time_only",
+      "feature": {
+        "use_side": false,
+        "use_age": true,
+        "use_video_time": true,
+        "use_problem_time": true
+      },
+      "params": 95075841,
+      "audit": {
+        "common_keys": 63,
+        "max_abs_diff": 0.0,
+        "extra_keys": [
+          "age_emb.weight"
+        ],
+        "seed": 2026,
+        "feature": {
+          "use_side": false,
+          "use_age": true,
+          "use_video_time": true,
+          "use_problem_time": true
+        },
+        "model_kind": "flex"
+      },
+      "forward_shape": [
+        8,
+        5
+      ],
+      "finite": true
+    },
+    {
+      "model": "M1a_Full",
+      "feature": {
+        "use_side": true,
+        "use_age": true,
+        "use_video_time": true,
+        "use_problem_time": true
+      },
+      "params": 106650113,
+      "audit": {
+        "common_keys": 63,
+        "max_abs_diff": 0.0,
+        "extra_keys": [
+          "age_emb.weight",
+          "course_emb.weight",
+          "course_proj.weight",
+          "exercise_emb.weight",
+          "exercise_proj.weight",
+          "problem_exercise_idx",
+          "video_course_idx"
+        ],
+        "seed": 2026,
+        "feature": {
+          "use_side": true,
+          "use_age": true,
+          "use_video_time": true,
+          "use_problem_time": true
+        },
+        "model_kind": "flex"
+      },
+      "forward_shape": [
+        8,
+        5
+      ],
+      "finite": true
+    }
+  ],
+  "device": "cuda",
+  "side_stats": {
+    "n_courses": 3299,
+    "n_exercises": 358267,
+    "video_items_with_course": 61506,
+    "problem_items_with_exercise": 971119
+  },
+  "data_records": 1248781,
+  "frozen_sha256_before": {
+    "data/processed/v3/phase2/events_s0.parquet": "98be9f6a5d65a0bce83bff460856753f19137a8303a0c9fab3f85388bb26ce8c",
+    "data/processed/v3/phase3/samples_natural_valid.parquet": "bf6c3ad7bf7cdc74d2e34176734f298fefa0530633f853b4288326b956388ec1",
+    "data/processed/v3/phase3/samples_natural_test.parquet": "abea0db114926284afa26fd0acb406a2c1dcb12d65591f8d8a7cfea4604feb57",
+    "data/processed/v3/phase3/candidate_pool.parquet": "9d5dd87b2b65bb4b8c1015308e85b437af19b5752200cd7d0ee17d5da6cc15fe"
+  }
+}

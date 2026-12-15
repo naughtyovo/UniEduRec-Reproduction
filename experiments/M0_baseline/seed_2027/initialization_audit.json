@@ -1,0 +1,13 @@
+{
+  "common_keys": 63,
+  "max_abs_diff": 0.0,
+  "extra_keys": [],
+  "seed": 2027,
+  "feature": {
+    "use_side": false,
+    "use_age": false,
+    "use_video_time": false,
+    "use_problem_time": false
+  },
+  "model_kind": "base"
+}

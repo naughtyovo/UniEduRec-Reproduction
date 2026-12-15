@@ -1,0 +1,11 @@
+{
+  "data/processed/v3/catalog_video.parquet": "9f130d13d1b0f48e7082fbcba6808f1afb5e9d771c7ed255d691af81ec35c3be",
+  "data/processed/v3/catalog_problem.parquet": "eaafa447b7632a08a2d57e859033090c2e9c7a9f45bc13e4a4fa68fe05026ca3",
+  "data/processed/v3/phase2/events_s0.parquet": "98be9f6a5d65a0bce83bff460856753f19137a8303a0c9fab3f85388bb26ce8c",
+  "data/processed/v3/phase3/candidate_pool.parquet": "9d5dd87b2b65bb4b8c1015308e85b437af19b5752200cd7d0ee17d5da6cc15fe",
+  "data/processed/v3/phase3/samples_natural_valid.parquet": "bf6c3ad7bf7cdc74d2e34176734f298fefa0530633f853b4288326b956388ec1",
+  "data/processed/v3/phase3/samples_natural_test.parquet": "abea0db114926284afa26fd0acb406a2c1dcb12d65591f8d8a7cfea4604feb57",
+  "data/processed/v3/phase4/id_map_users.parquet": "f799a8fc75418b368e239fbf5aa0fef73a9b2e5c63cb9fbff5cf990ae8a872c2",
+  "data/processed/v3/phase4/id_map_items.parquet": "ba8939505ea56224efb76bad805b6d2ae0599fdf207ce76536dde0127326add1",
+  "data/processed/v3/phase4/training_pairs.parquet": "1de253a543ad5c51079008afd940336d8f82926433f3ddf99c934a3046a62d28"
+}

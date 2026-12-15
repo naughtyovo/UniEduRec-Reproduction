@@ -1,0 +1,20 @@
+{
+  "common_keys": 63,
+  "max_abs_diff": 0.0,
+  "extra_keys": [
+    "course_emb.weight",
+    "course_proj.weight",
+    "exercise_emb.weight",
+    "exercise_proj.weight",
+    "problem_exercise_idx",
+    "video_course_idx"
+  ],
+  "seed": 2027,
+  "feature": {
+    "use_side": true,
+    "use_age": false,
+    "use_video_time": false,
+    "use_problem_time": false
+  },
+  "model_kind": "flex"
+}

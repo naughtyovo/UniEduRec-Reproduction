@@ -1,0 +1,15 @@
+{
+  "common_keys": 63,
+  "max_abs_diff": 0.0,
+  "extra_keys": [
+    "age_emb.weight"
+  ],
+  "seed": 2027,
+  "feature": {
+    "use_side": false,
+    "use_age": true,
+    "use_video_time": true,
+    "use_problem_time": true
+  },
+  "model_kind": "flex"
+}

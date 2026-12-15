@@ -1,0 +1,32 @@
+{
+  "model": "M0_baseline",
+  "seed": 2028,
+  "best_epoch": 3,
+  "best_val_hr5": 0.8139353735573042,
+  "test": {
+    "filtered": {
+      "n": 312760,
+      "HR@5": 0.7861459265890779,
+      "NDCG@5": 0.6796642249213644,
+      "HR@10": 0.8433942959457731,
+      "NDCG@10": 0.6982971610870141,
+      "MRR": 0.6571686540904307
+    },
+    "full": {
+      "n": 320310,
+      "HR@5": 0.7676157472448566,
+      "NDCG@5": 0.6636439167881302,
+      "HR@10": 0.8235147201148887,
+      "NDCG@10": 0.6818376575866335,
+      "MRR": 0.6416785871603233
+    }
+  },
+  "train_including_validation_seconds": 2302.6,
+  "train_excluding_validation_approx_seconds": 2041.2389451250433,
+  "validation_seconds": 261.3610548749566,
+  "test_seconds": 85.77470571105368,
+  "peak_gpu_allocated_MiB": 2121,
+  "tested_sha256": "ebad77a3692fc9105547ac3a25dc2b51504571fe041911cd928ecff470c2baa5",
+  "wall_seconds": 2590.9194028829224,
+  "status": "completed"
+}

@@ -1,0 +1,9 @@
+{
+  "commit": "2b0af303748aae9fed197f24afc42f733d11946e",
+  "python": "3.11.11 (main, Dec  4 2024, 08:55:07) [GCC 11.4.0]",
+  "platform": "Linux-5.15.0-141-generic-x86_64-with-glibc2.35",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "cudnn": 90100,
+  "gpu": "NVIDIA GeForce GTX 1080 Ti"
+}

@@ -1,0 +1,41 @@
+{
+  "model": "M1a_Full",
+  "model_kind": "flex",
+  "features": {
+    "use_side": true,
+    "use_age": true,
+    "use_video_time": true,
+    "use_problem_time": true
+  },
+  "seed": 2026,
+  "training": {
+    "d": 64,
+    "layers": 2,
+    "heads": 4,
+    "max_len": 50,
+    "epochs": 3,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 1e-06,
+    "seed": 2026,
+    "max_train_records": null
+  },
+  "loss": "BPR",
+  "optimizer": "AdamW",
+  "side_dim": 32,
+  "age_buckets": 10,
+  "train_records": 1248781,
+  "negatives_per_train_record": 4,
+  "protocol": "Natural 1:99",
+  "valid_records": 320310,
+  "test_records": 320310,
+  "eval_batch_size": 256,
+  "selection": "max valid filtered HR@5; earliest tie; reload best.pt before test",
+  "cublas_workspace": ":4096:8",
+  "deterministic_algorithms": "warn_only",
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": true,
+  "precision": "float32",
+  "data_root": "data/processed/v3",
+  "output": "data/processed/v3/phase8d_selected/M1a_Full/seed_2026"
+}
